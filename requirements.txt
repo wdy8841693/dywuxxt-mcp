@@ -1,0 +1,4 @@
+requests>=2.28
+pycryptodome>=3.15
+# 可选：少数被风控的写操作需要真实浏览器
+# playwright>=1.40

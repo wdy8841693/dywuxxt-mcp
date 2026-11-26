@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xuexitong-mcp"
+version = "1.0.0"
+description = "学习通（超星）MCP Server —— 教师侧教学全流程操作能力，任何 MCP 客户端可用"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "dywu" }]
+keywords = ["mcp", "chaoxing", "xuexitong", "education", "teacher"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "requests>=2.28",
+    "pycryptodome>=3.15",
+]
+
+[project.optional-dependencies]
+# 少数被风控的写操作需要真实浏览器兜底
+browser = ["playwright>=1.40"]
+
+[project.scripts]
+xuexitong-mcp = "xuexitong_mcp.server:main"
+
+[tool.setuptools.packages.find]
+include = ["xuexitong_mcp*"]

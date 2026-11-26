@@ -1,0 +1,97 @@
+{
+  "server": {
+    "name": "xuexitong",
+    "version": "1.0.0",
+    "transport": "stdio",
+    "protocol": "2024-11-05"
+  },
+  "total_tools": 60,
+  "categories": {
+    "read": [
+      "xt_courses",
+      "xt_homework",
+      "xt_homework_all",
+      "xt_page_text",
+      "xt_teacher_courses",
+      "xt_teacher_works",
+      "xt_teacher_work_detail",
+      "xt_teacher_students",
+      "xt_teacher_stats",
+      "xt_teacher_materials",
+      "xt_teacher_chapters",
+      "xt_teacher_cards",
+      "xt_teacher_export",
+      "xt_teacher_download_material",
+      "xt_teacher_download",
+      "xt_teacher_classes",
+      "xt_teacher_class_students",
+      "xt_teacher_team",
+      "xt_teacher_score_weight",
+      "xt_teacher_course_info",
+      "xt_teacher_course_logs"
+    ],
+    "course_build": [
+      "xt_teacher_upload_material",
+      "xt_teacher_delete_material",
+      "xt_teacher_create_chapter",
+      "xt_teacher_rename_chapter",
+      "xt_teacher_delete_chapter",
+      "xt_teacher_create_card",
+      "xt_teacher_delete_card"
+    ],
+    "work_exam": [
+      "xt_teacher_create_work",
+      "xt_teacher_create_exam",
+      "xt_teacher_publish_work",
+      "xt_teacher_publish_exam",
+      "xt_teacher_create_qbank_question"
+    ],
+    "activity": [
+      "xt_teacher_create_sign",
+      "xt_teacher_create_score_activity",
+      "xt_teacher_end_activity",
+      "xt_teacher_delete_activity"
+    ],
+    "manage": [
+      "xt_teacher_create_class",
+      "xt_teacher_rename_class",
+      "xt_teacher_delete_class",
+      "xt_teacher_add_student",
+      "xt_teacher_import_students",
+      "xt_teacher_import_students_excel",
+      "xt_teacher_verify_import_code",
+      "xt_teacher_add_teacher",
+      "xt_teacher_end_class",
+      "xt_teacher_set_score_weight",
+      "xt_teacher_update_course",
+      "xt_teacher_set_navigation",
+      "xt_teacher_upload_cover",
+      "xt_teacher_set_cover",
+      "xt_teacher_set_logo",
+      "xt_teacher_set_course_switch",
+      "xt_teacher_delete_course",
+      "xt_teacher_restart_course"
+    ],
+    "ai": [
+      "xt_teacher_create_ai_practice",
+      "xt_teacher_create_ai_classroom",
+      "xt_teacher_create_knowledge_base"
+    ],
+    "auth": [
+      "xt_login",
+      "xt_seed_enc"
+    ]
+  },
+  "write_safety": {
+    "default_dry_run": true,
+    "risky_need_confirm": [
+      "xt_teacher_delete_course",
+      "xt_teacher_restart_course"
+    ]
+  },
+  "known_limits": [
+    "普通签到以外的活动结束接口未通（finishTimerSign 仅限时签到）",
+    "少数写接口直连被风控，需 Playwright 兜底（可选依赖 browser）",
+    "依赖逆向私有接口，学习通改版可能失效"
+  ]
+}
